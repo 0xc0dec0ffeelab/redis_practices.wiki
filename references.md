@@ -1,0 +1,3 @@
+- [Redis還在學](https://ithelp.ithome.com.tw/users/20111658/ironman/4426)
+- [Master Redis v7.0 with hands-on exercises. Includes Modules, Scripting, Concurrency, and Streams!](https://www.udemy.com/course/redis-the-complete-developers-guide-p/learn/lecture/32529184#overview)
+- [从Redis的核心原理开始，全面系统掌握Redis](https://www.udemy.com/course/redis-di/learn/lecture/48091819)
